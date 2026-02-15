@@ -64,9 +64,20 @@
 	},
 	"scripts": {
 		"compile": "npx gulp compile-extension:xyne-chat",
-		"watch": "npx gulp watch-extension:xyne-chat"
+		"compile:webview": "node esbuild.webview.mjs",
+		"compile:all": "npm run compile && npm run compile:webview",
+		"watch": "npx gulp watch-extension:xyne-chat",
+		"watch:webview": "node esbuild.webview.mjs --watch",
+		"build:production": "npm run compile && node esbuild.webview.mjs --production"
 	},
 	"devDependencies": {
-		"@types/node": "22.x"
+		"@types/node": "22.x",
+		"@types/react": "^18.2.0",
+		"@types/react-dom": "^18.2.0",
+		"esbuild": "^0.20.0"
+	},
+	"dependencies": {
+		"react": "^18.2.0",
+		"react-dom": "^18.2.0"
 	}
 }
