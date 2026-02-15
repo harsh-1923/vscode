@@ -1,0 +1,72 @@
+{
+	"name": "xyne-chat",
+	"displayName": "%displayName%",
+	"description": "%description%",
+	"version": "1.0.0",
+	"publisher": "vscode",
+	"license": "MIT",
+	"engines": {
+		"vscode": "*"
+	},
+	"capabilities": {
+		"virtualWorkspaces": true,
+		"untrustedWorkspaces": {
+			"supported": true
+		}
+	},
+	"activationEvents": [
+		"onWebviewPanel:xyne-chat.chatPanel",
+		"onView:xyne-chat.channels"
+	],
+	"main": "./out/extension",
+	"categories": [
+		"Other"
+	],
+	"contributes": {
+		"commands": [
+			{
+				"command": "xyne-chat.open",
+				"title": "%openCommand%",
+				"category": "Xyne Chat",
+				"icon": "$(comment-discussion)"
+			},
+			{
+				"command": "xyne-chat.openPicker",
+				"title": "%openPickerCommand%",
+				"category": "Xyne Chat",
+				"icon": "$(comment-discussion)"
+			}
+		],
+		"keybindings": [
+			{
+				"command": "xyne-chat.openPicker",
+				"key": "ctrl+shift+y",
+				"mac": "cmd+shift+y"
+			}
+		],
+		"viewsContainers": {
+			"activitybar": [
+				{
+					"id": "xyne-chat",
+					"title": "%displayName%",
+					"icon": "$(comment-discussion)"
+				}
+			]
+		},
+		"views": {
+			"xyne-chat": [
+				{
+					"id": "xyne-chat.channels",
+					"name": "%channelsViewName%"
+				}
+			]
+		}
+	},
+	"scripts": {
+		"compile": "npx gulp compile-extension:xyne-chat",
+		"watch": "npx gulp watch-extension:xyne-chat"
+	},
+	"devDependencies": {
+		"@types/node": "22.x"
+	}
+}

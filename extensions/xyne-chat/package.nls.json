@@ -1,0 +1,7 @@
+{
+	"displayName": "Xyne Chat",
+	"description": "Xyne Chat extension for VS Code",
+	"openCommand": "Open Xyne Chat",
+	"openPickerCommand": "Open Channel",
+	"channelsViewName": "Channels"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "theme-xyne-spaces-pro",
+  "displayName": "%displayName%",
+  "description": "%description%",
+  "version": "10.0.0",
+  "publisher": "vscode",
+  "license": "MIT",
+  "engines": {
+    "vscode": "*"
+  },
+  "enabledApiProposals": [
+    "css"
+  ],
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "id": "Xyne Spaces Pro",
+        "label": "%themeLabel%",
+        "uiTheme": "vs-dark",
+        "path": "./themes/xyne-spaces-pro-theme.json"
+      }
+    ],
+    "css": [
+      {
+        "path": "./themes/styles.css"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/microsoft/vscode.git"
+  }
+}
